@@ -23,3 +23,5 @@ This is an attempt to create a list, the quality of the plugins may vary widely
 
 ### https://github.com/marcusgreen/assignsubmission_pxaiwriter
 
+### https://github.com/praxisdigital/mod_smartlink
+
