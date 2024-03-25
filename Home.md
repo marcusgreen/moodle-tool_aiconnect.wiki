@@ -1,5 +1,8 @@
 # Moodle Plugins that use Large Langage Models such as ChatGPT
 
+This is an attempt to create a list, the quality of the plugins may vary widely
+
+###  https://github.com/marcusgreen/moodle-tool_aiconnect
 
 ### https://github.com/marcusgreen/moodle-qtype_aitext
 
@@ -15,4 +18,6 @@
 
 ### https://github.com/developerck/moodle-atto_aic/
 * https://moodle.org/plugins/atto_aic
+
+https://github.com/marcusgreen/assignsubmission_pxaiwriter
 
