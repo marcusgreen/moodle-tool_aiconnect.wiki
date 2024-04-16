@@ -4,12 +4,12 @@ As admin user go to
 
 ``admin/settings.php?section=httpsecurity``
 
-Remove this from cURL blocked hosts list
+Remove this from **cURL blocked hosts list**
 
 192.168.0.0/16
 
 Assuming your ollama is not listening on port 80, add its port to 
-cURL allowed ports list
+**cURL allowed ports list**
 
 e.g. 
 11434
