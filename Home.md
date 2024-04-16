@@ -2,7 +2,7 @@
 
 As admin user go to 
 
-admin/settings.php?section=httpsecurity
+``admin/settings.php?section=httpsecurity``
 
 Remove this from cURL blocked hosts list
 
