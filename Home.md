@@ -1,5 +1,8 @@
 # Configure moodle-tool_aiconnect with ollama
 
+Ollama defaults to serving on port 11434. If you can configure your ollama to serve on port 89 the
+rest of this will not be necessary.
+
 As admin user go to 
 
 ``admin/settings.php?section=httpsecurity``
@@ -13,6 +16,15 @@ Assuming your ollama is not listening on port 80, add its port to
 
 e.g. 
 11434
+
+Assuming you have put your Ollama server on a local machine with the dns set up as 
+myollama, The Endpoint url will probably look something like
+
+http://myollama:11434/v1/chat/completions
+
+I have found that the mistral model responds well to being asked to only return json.
+
+
 
 # Moodle Plugins that use Large Langage Models such as ChatGPT
 
