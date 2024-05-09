@@ -52,3 +52,5 @@ This is an attempt to create a list, the quality of the plugins may vary widely
 * https://moodle.org/plugins/atto_aic
 
 https://github.com/EduardoKrausME/moodle-local_geniai
+
+https://github.com/michael-milette/moodle-local_aiid.git
