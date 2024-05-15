@@ -27,7 +27,10 @@ I have found that the mistral model responds well to being asked to only return 
 An interesting cloud service with open source models is available at 
 https://console.groq.com
 Get a key and use this for the endpoint
-https://api.groq.com/openai/v1
+https://api.groq.com/openai/v1/chat/completions
+
+See here for a list of supported models
+https://console.groq.com/docs/models
 
 # Moodle Plugins that use Large Langage Models such as ChatGPT
 
