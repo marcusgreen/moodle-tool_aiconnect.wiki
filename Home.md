@@ -53,3 +53,5 @@ https://github.com/developerck/moodle-atto_aic
 https://github.com/EduardoKrausME/moodle-local_geniai
 
 https://github.com/michael-milette/moodle-local_aiid.git
+
+https://github.com/mebis-lp/moodle-local_ai_manager
