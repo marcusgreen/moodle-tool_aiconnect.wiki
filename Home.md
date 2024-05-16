@@ -61,3 +61,5 @@ https://github.com/EduardoKrausME/moodle-local_geniai
 https://github.com/michael-milette/moodle-local_aiid.git
 
 https://github.com/mebis-lp/moodle-local_ai_manager
+
+https://github.com/yedidiaklein/moodle-repository_txttoimg
