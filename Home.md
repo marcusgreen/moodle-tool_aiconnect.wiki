@@ -32,7 +32,13 @@ https://api.groq.com/openai/v1/chat/completions
 See here for a list of supported models
 https://console.groq.com/docs/models
 
+
+
 # Moodle Plugins that use Large Langage Models such as ChatGPT
+
+See this search for items in the plugins database 
+
+https://moodle.org/plugins/?q=chatgpt
 
 This is an attempt to create a list, the quality of the plugins may vary widely
 
