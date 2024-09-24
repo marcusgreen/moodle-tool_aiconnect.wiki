@@ -1,6 +1,11 @@
 # Configure moodle-tool_aiconnect with ollama
 
-Ollama defaults to serving on port 11434. If you can configure your ollama to serve on port 89 the
+See the Ollama FAQ for the full details on this.
+
+https://github.com/ollama/ollama/blob/main/docs/faq.md
+
+
+Ollama defaults to serving on port 11434. If you can configure your ollama to serve on port 80 the
 rest of this will not be necessary.
 
 As admin user go to 
