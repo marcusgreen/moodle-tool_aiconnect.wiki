@@ -53,7 +53,10 @@ https://github.com/enovation/moodle-local_ai_connector
 
 https://github.com/marcusgreen/moodle-tool_aiconnect (fork of ennovation plugin)
 
+
+
 https://github.com/yedidiaklein/moodle-local_aiquestions
+Last updated Jun 23
 
 https://github.com/praxisdigital/assignsubmission_pxaiwriter
 
