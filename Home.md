@@ -71,3 +71,7 @@ https://github.com/michael-milette/moodle-local_aiid.git
 https://github.com/mebis-lp/moodle-local_ai_manager
 
 https://github.com/yedidiaklein/moodle-repository_txttoimg
+
+https://github.com/mhughes2k/moodle-search_solrrag
+
+https://github.com/khairu-aqsara/moodle-blocks_terusrag
