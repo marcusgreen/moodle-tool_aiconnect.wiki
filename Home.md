@@ -1,4 +1,4 @@
-# Configure moodle-tool_aiconnect with ollama
+# Configure with ollama
 
 See the Ollama FAQ for the full details on this.
 
