@@ -1,1 +1,42 @@
-Hello
+### Moodle Plugins that use Large Langage Models such as ChatGPT
+
+See this search for items in the plugins database 
+
+https://moodle.org/plugins/?q=chatgpt
+
+
+This is an attempt to create a list, the quality of the plugins may vary widely. I have not included plugins that require a subscription to the plugin provider, although of course, they require access to an LLM
+
+https://github.com/marcusgreen/moodle-qtype_aitext
+
+https://github.com/enovation/moodle-local_ai_connector
+
+https://github.com/marcusgreen/moodle-tool_aiconnect (fork of ennovation plugin)
+
+[git@github.com:khairu-aqsara/moodle-blocks_terusrag.git
+](https://github.com/khairu-aqsara/moodle-blocks_terusrag)
+
+https://github.com/yedidiaklein/moodle-local_aiquestions
+Last updated Jun 23
+
+https://github.com/praxisdigital/assignsubmission_pxaiwriter
+
+https://github.com/praxisdigital/mod_smartlink
+
+https://github.com/developerck/moodle-atto_aic
+
+https://github.com/EduardoKrausME/moodle-local_geniai
+
+https://github.com/michael-milette/moodle-local_aiid.git
+
+https://github.com/mebis-lp/moodle-local_ai_manager
+
+https://github.com/mebis-lp/moodle-block_ai_control
+
+https://github.com/mebis-lp/moodle-block_ai_chat
+
+https://github.com/yedidiaklein/moodle-repository_txttoimg
+
+https://github.com/mhughes2k/moodle-search_solrrag
+
+https://github.com/khairu-aqsara/moodle-blocks_terusrag
