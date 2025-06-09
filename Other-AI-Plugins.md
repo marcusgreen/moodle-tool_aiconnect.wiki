@@ -1,4 +1,4 @@
-### Moodle Plugins that use Large Langage Models such as ChatGPT
+### Moodle AI Plugins
 
 See this search for items in the plugins database 
 
