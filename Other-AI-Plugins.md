@@ -17,7 +17,6 @@ https://github.com/marcusgreen/moodle-tool_aiconnect (fork of ennovation plugin)
 ](https://github.com/khairu-aqsara/moodle-blocks_terusrag)
 
 https://github.com/yedidiaklein/moodle-local_aiquestions
-Last updated Jun 23
 
 https://github.com/praxisdigital/assignsubmission_pxaiwriter
 
