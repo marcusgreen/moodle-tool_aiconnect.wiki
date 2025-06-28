@@ -44,9 +44,10 @@ https://github.com/khairu-aqsara/moodle-blocks_terusrag
 
 https://github.com/developerck/moodle-atto_aic
 
-**Smart Edu Content summaries**</br>
+**Smart Edu Content summaries**<br/>
 https://github.com/dired-ufla/moodle-block_smartedu
 
+**AI Course Designer**  <br/>
 https://github.com/michael-milette/moodle-local_aiid
 
 https://github.com/yedidiaklein/moodle-repository_txttoimg
