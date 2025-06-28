@@ -13,18 +13,13 @@ https://github.com/enovation/moodle-local_ai_connector
 
 https://github.com/marcusgreen/moodle-tool_aiconnect (fork of ennovation plugin)
 
-
 https://github.com/mebis-lp/moodle-local_ai_manager
-
 
 ## Chat
 
 https://github.com/mebis-lp/moodle-block_ai_chat
 
-
-
-[git@github.com:khairu-aqsara/moodle-blocks_terusrag.git
-](https://github.com/khairu-aqsara/moodle-blocks_terusrag)
+https://github.com/Limekiller/moodle-block_openai_chat
 
 ## Quiz Questions
 
