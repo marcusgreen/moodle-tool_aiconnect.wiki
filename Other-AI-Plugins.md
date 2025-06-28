@@ -29,11 +29,14 @@ https://github.com/EduardoKrausME/moodle-local_geniai
 https://github.com/michael-milette/moodle-local_aiid.git
 
 ### Assignment
-**Submission plugin to define submission scope of steps** <br/>
-https://github.com/praxisdigital/assignsubmission_pxaiwriter
 
+***
+
+**Submission plugin to define submission scope of steps** <br/>
+https://github.com/praxisdigital/assignsubmission_pxaiwriter <br/>
 https://github.com/praxisdigital/mod_smartlink
 
+**Assignment AI Feedback for online text submissions** <br/>
 https://github.com/marcusgreen/moodle-assignfeedback_aif
 
 ### Search/Rag
