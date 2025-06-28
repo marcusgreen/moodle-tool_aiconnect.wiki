@@ -7,14 +7,6 @@ https://moodle.org/plugins/?q=chatgpt
 
 This is an attempt to create a list, the quality of the plugins may vary widely. I have not included plugins that require a subscription to the plugin provider, although of course, they require access to an LLM
 
-### Back ends
-
-https://github.com/enovation/moodle-local_ai_connector
-
-https://github.com/marcusgreen/moodle-tool_aiconnect (fork of ennovation plugin)
-
-https://github.com/mebis-lp/moodle-local_ai_manager
-
 ## Chat
 
 https://github.com/mebis-lp/moodle-block_ai_chat
@@ -57,4 +49,12 @@ https://github.com/michael-milette/moodle-local_aiid
 https://github.com/yedidiaklein/moodle-repository_txttoimg
 
 https://github.com/mebis-lp/moodle-block_ai_control
+
+### Back ends
+
+https://github.com/enovation/moodle-local_ai_connector
+
+https://github.com/marcusgreen/moodle-tool_aiconnect (fork of ennovation plugin)
+
+https://github.com/mebis-lp/moodle-local_ai_manager
 
