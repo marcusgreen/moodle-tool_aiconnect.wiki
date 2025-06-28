@@ -33,8 +33,6 @@ https://github.com/EduardoKrausME/moodle-local_geniai
 
 https://github.com/michael-milette/moodle-local_aiid.git
 
-https://github.com/yedidiaklein/moodle-repository_txttoimg
-
 ### Assignment
 
 https://github.com/praxisdigital/assignsubmission_pxaiwriter
