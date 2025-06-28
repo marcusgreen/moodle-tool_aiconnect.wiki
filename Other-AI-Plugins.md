@@ -11,6 +11,11 @@ https://github.com/marcusgreen/moodle-qtype_aitext
 
 https://github.com/mebis-lp/moodle-qbank_questiongen
 
+## Chat
+
+https://github.com/mebis-lp/moodle-block_ai_chat
+
+
 https://github.com/EduardoKrausME/moodle-local_geniai
 
 
@@ -35,7 +40,6 @@ https://github.com/mebis-lp/moodle-local_ai_manager
 
 https://github.com/mebis-lp/moodle-block_ai_control
 
-https://github.com/mebis-lp/moodle-block_ai_chat
 
 https://github.com/yedidiaklein/moodle-repository_txttoimg
 
