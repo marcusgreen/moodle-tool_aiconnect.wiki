@@ -61,5 +61,7 @@ https://github.com/khairu-aqsara/moodle-blocks_terusrag
 ## Utils
 https://github.com/developerck/moodle-atto_aic
 
+https://github.com/dired-ufla/moodle-block_smartedu
+
 https://github.com/michael-milette/moodle-local_aiid
 
