@@ -37,18 +37,20 @@ https://github.com/yedidiaklein/moodle-local_aiquestions
 https://github.com/EduardoKrausME/moodle-local_geniai
 
 
-https://github.com/praxisdigital/assignsubmission_pxaiwriter
-
-https://github.com/praxisdigital/mod_smartlink
-
-https://github.com/developerck/moodle-atto_aic
-
 https://github.com/michael-milette/moodle-local_aiid.git
 
 
 https://github.com/mebis-lp/moodle-block_ai_control
 
 https://github.com/yedidiaklein/moodle-repository_txttoimg
+
+### Assignment
+
+https://github.com/praxisdigital/assignsubmission_pxaiwriter
+
+https://github.com/praxisdigital/mod_smartlink
+
+https://github.com/marcusgreen/moodle-assignfeedback_aif
 
 ### Search/Rag
 
@@ -57,4 +59,6 @@ https://github.com/mhughes2k/moodle-search_solrrag
 https://github.com/khairu-aqsara/moodle-blocks_terusrag
 
 ## Utils
+https://github.com/developerck/moodle-atto_aic
+
 
