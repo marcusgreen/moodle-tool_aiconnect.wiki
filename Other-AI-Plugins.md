@@ -15,10 +15,6 @@ https://github.com/mebis-lp/moodle-qbank_questiongen
 
 https://github.com/mebis-lp/moodle-block_ai_chat
 
-
-https://github.com/EduardoKrausME/moodle-local_geniai
-
-
 https://github.com/enovation/moodle-local_ai_connector
 
 https://github.com/marcusgreen/moodle-tool_aiconnect (fork of ennovation plugin)
@@ -26,7 +22,12 @@ https://github.com/marcusgreen/moodle-tool_aiconnect (fork of ennovation plugin)
 [git@github.com:khairu-aqsara/moodle-blocks_terusrag.git
 ](https://github.com/khairu-aqsara/moodle-blocks_terusrag)
 
+## Quiz Questions
+
 https://github.com/yedidiaklein/moodle-local_aiquestions
+
+https://github.com/EduardoKrausME/moodle-local_geniai
+
 
 https://github.com/praxisdigital/assignsubmission_pxaiwriter
 
@@ -39,7 +40,6 @@ https://github.com/michael-milette/moodle-local_aiid.git
 https://github.com/mebis-lp/moodle-local_ai_manager
 
 https://github.com/mebis-lp/moodle-block_ai_control
-
 
 https://github.com/yedidiaklein/moodle-repository_txttoimg
 
