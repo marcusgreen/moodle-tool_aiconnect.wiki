@@ -15,15 +15,18 @@ https://github.com/mebis-lp/moodle-block_ai_chat
 https://github.com/Limekiller/moodle-block_openai_chat
 
 ## Quiz Questions
-
+**AI Feedback on free text quiz questions** <br/>
 https://github.com/marcusgreen/moodle-qtype_aitext
 
+**Generate quiz questions from course content** <br/>
 https://github.com/mebis-lp/moodle-qbank_questiongen
 
 https://github.com/yedidiaklein/moodle-local_aiquestions
 
+**AI Text to questions generator** <br/>
 https://github.com/EduardoKrausME/moodle-local_geniai
 
+**AI Course Designer** <br/>
 https://github.com/michael-milette/moodle-local_aiid.git
 
 ### Assignment
