@@ -4,7 +4,6 @@ See this search for items in the plugins database
 
 https://moodle.org/plugins/?q=chatgpt
 
-
 This is an attempt to create a list, the quality of the plugins may vary widely. I have not included plugins that require a subscription to the plugin provider, although of course, they require access to an LLM
 
 ## Chat
@@ -30,7 +29,7 @@ https://github.com/EduardoKrausME/moodle-local_geniai
 https://github.com/michael-milette/moodle-local_aiid.git
 
 ### Assignment
-
+**Submission plugin to define submission scope of steps** <br/>
 https://github.com/praxisdigital/assignsubmission_pxaiwriter
 
 https://github.com/praxisdigital/mod_smartlink
@@ -38,6 +37,9 @@ https://github.com/praxisdigital/mod_smartlink
 https://github.com/marcusgreen/moodle-assignfeedback_aif
 
 ### Search/Rag
+
+***
+
 **SOLR full text search with vector AI** <br/>
 https://github.com/mhughes2k/moodle-search_solrrag
 
