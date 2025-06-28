@@ -35,9 +35,10 @@ https://github.com/praxisdigital/mod_smartlink
 https://github.com/marcusgreen/moodle-assignfeedback_aif
 
 ### Search/Rag
-
+**SOLR full text search with vector AI** <br/>
 https://github.com/mhughes2k/moodle-search_solrrag
 
+**AI Search of course names and summaries** <br/>
 https://github.com/khairu-aqsara/moodle-blocks_terusrag
 
 ## Utils
