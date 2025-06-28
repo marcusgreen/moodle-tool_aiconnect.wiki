@@ -65,3 +65,4 @@ https://github.com/dired-ufla/moodle-block_smartedu
 
 https://github.com/michael-milette/moodle-local_aiid
 
+https://github.com/yedidiaklein/moodle-repository_txttoimg
