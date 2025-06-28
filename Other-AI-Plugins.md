@@ -9,6 +9,11 @@ This is an attempt to create a list, the quality of the plugins may vary widely.
 
 https://github.com/marcusgreen/moodle-qtype_aitext
 
+https://github.com/mebis-lp/moodle-qbank_questiongen
+
+https://github.com/EduardoKrausME/moodle-local_geniai
+
+
 https://github.com/enovation/moodle-local_ai_connector
 
 https://github.com/marcusgreen/moodle-tool_aiconnect (fork of ennovation plugin)
@@ -23,8 +28,6 @@ https://github.com/praxisdigital/assignsubmission_pxaiwriter
 https://github.com/praxisdigital/mod_smartlink
 
 https://github.com/developerck/moodle-atto_aic
-
-https://github.com/EduardoKrausME/moodle-local_geniai
 
 https://github.com/michael-milette/moodle-local_aiid.git
 
