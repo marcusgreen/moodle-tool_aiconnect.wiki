@@ -7,9 +7,6 @@ https://moodle.org/plugins/?q=chatgpt
 
 This is an attempt to create a list, the quality of the plugins may vary widely. I have not included plugins that require a subscription to the plugin provider, although of course, they require access to an LLM
 
-https://github.com/marcusgreen/moodle-qtype_aitext
-
-https://github.com/mebis-lp/moodle-qbank_questiongen
 
 ## Chat
 
@@ -23,6 +20,10 @@ https://github.com/marcusgreen/moodle-tool_aiconnect (fork of ennovation plugin)
 ](https://github.com/khairu-aqsara/moodle-blocks_terusrag)
 
 ## Quiz Questions
+
+https://github.com/marcusgreen/moodle-qtype_aitext
+
+https://github.com/mebis-lp/moodle-qbank_questiongen
 
 https://github.com/yedidiaklein/moodle-local_aiquestions
 
@@ -42,6 +43,8 @@ https://github.com/mebis-lp/moodle-local_ai_manager
 https://github.com/mebis-lp/moodle-block_ai_control
 
 https://github.com/yedidiaklein/moodle-repository_txttoimg
+
+### Search/Rag
 
 https://github.com/mhughes2k/moodle-search_solrrag
 
