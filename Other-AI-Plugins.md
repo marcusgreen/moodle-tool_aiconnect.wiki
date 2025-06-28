@@ -8,9 +8,10 @@ https://moodle.org/plugins/?q=chatgpt
 This is an attempt to create a list, the quality of the plugins may vary widely. I have not included plugins that require a subscription to the plugin provider, although of course, they require access to an LLM
 
 ## Chat
-
+**Mebis chat** <br/>
 https://github.com/mebis-lp/moodle-block_ai_chat
 
+**Chat block** <br/>
 https://github.com/Limekiller/moodle-block_openai_chat
 
 ## Quiz Questions
@@ -40,8 +41,9 @@ https://github.com/mhughes2k/moodle-search_solrrag
 https://github.com/khairu-aqsara/moodle-blocks_terusrag
 
 ## Utils
-**Atto Editor plugin to integrate CHATGPT**
+***
 
+**Atto Editor plugin to integrate CHATGPT** <br/>
 https://github.com/developerck/moodle-atto_aic
 
 **Smart Edu Content summaries**<br/>
@@ -50,15 +52,24 @@ https://github.com/dired-ufla/moodle-block_smartedu
 **AI Course Designer**  <br/>
 https://github.com/michael-milette/moodle-local_aiid
 
+**Generate images** <br/>
 https://github.com/yedidiaklein/moodle-repository_txttoimg
 
+**Control the mebis back end** <br/>
 https://github.com/mebis-lp/moodle-block_ai_control
+
+
 
 ### Back ends
 
+***
+
+**Enovation AI connector**<br/>
 https://github.com/enovation/moodle-local_ai_connector
 
-https://github.com/marcusgreen/moodle-tool_aiconnect (fork of ennovation plugin)
+**Fork of Ennovation AI Connector** <br/>
+https://github.com/marcusgreen/moodle-tool_aiconnect
 
+**Mebis AI Manager/connector** <br/>
 https://github.com/mebis-lp/moodle-local_ai_manager
 
