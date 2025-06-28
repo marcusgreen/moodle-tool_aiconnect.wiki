@@ -36,11 +36,7 @@ https://github.com/yedidiaklein/moodle-local_aiquestions
 
 https://github.com/EduardoKrausME/moodle-local_geniai
 
-
 https://github.com/michael-milette/moodle-local_aiid.git
-
-
-https://github.com/mebis-lp/moodle-block_ai_control
 
 https://github.com/yedidiaklein/moodle-repository_txttoimg
 
@@ -66,3 +62,6 @@ https://github.com/dired-ufla/moodle-block_smartedu
 https://github.com/michael-milette/moodle-local_aiid
 
 https://github.com/yedidiaklein/moodle-repository_txttoimg
+
+https://github.com/mebis-lp/moodle-block_ai_control
+
