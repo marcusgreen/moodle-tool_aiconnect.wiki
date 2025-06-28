@@ -40,8 +40,11 @@ https://github.com/mhughes2k/moodle-search_solrrag
 https://github.com/khairu-aqsara/moodle-blocks_terusrag
 
 ## Utils
+**Atto Editor plugin to integrate CHATGPT**
+
 https://github.com/developerck/moodle-atto_aic
 
+**Smart Edu Content summaries**</br>
 https://github.com/dired-ufla/moodle-block_smartedu
 
 https://github.com/michael-milette/moodle-local_aiid
