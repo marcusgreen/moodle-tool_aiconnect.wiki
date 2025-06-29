@@ -55,6 +55,9 @@ https://github.com/khairu-aqsara/moodle-blocks_terusrag
 **Atto Editor plugin to integrate CHATGPT** <br/>
 https://github.com/developerck/moodle-atto_aic
 
+**Tiny MCE plugin to integrate with Mebis suite** <br/>
+https://github.com/mebis-lp/moodle-tiny_ai
+
 **Smart Edu Content summaries**<br/>
 https://github.com/dired-ufla/moodle-block_smartedu
 
