@@ -70,6 +70,10 @@ https://github.com/yedidiaklein/moodle-repository_txttoimg
 **Control the mebis back end** <br/>
 https://github.com/mebis-lp/moodle-block_ai_control
 
+** Uses Moodle core_ai (creators sell keys) **
+https://github.com/industria-elearning/moodle-aiprovider_datacurso
+
+
 
 
 ### Back ends
