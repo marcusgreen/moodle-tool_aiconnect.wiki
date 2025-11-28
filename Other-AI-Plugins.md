@@ -6,6 +6,11 @@ https://moodle.org/plugins/?q=chatgpt
 
 This is an attempt to create a list, the quality of the plugins may vary widely. I have not included plugins that require a subscription to the plugin provider, although of course, they require access to an LLM
 
+## images
+
+AI Image repository for AI image generation and editing tool accessible from the  editor and file managers
+https://moodle.org/plugins/repository_aiimage
+
 ## Chat
 **Mebis chat** <br/>
 https://github.com/mebis-lp/moodle-block_ai_chat
