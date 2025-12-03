@@ -4,7 +4,7 @@ See this search for items in the plugins database
 
 https://moodle.org/plugins/?q=chatgpt
 
-This is an attempt to create a list, the quality of the plugins may vary widely. I have not included plugins that require a subscription to the plugin provider, although of course, they require access to an LLM
+This is an attempt to create a list, the quality of the plugins may vary widely. 
 
 ## images
 
@@ -93,4 +93,9 @@ https://github.com/marcusgreen/moodle-tool_aiconnect
 
 **Mebis AI Manager/connector** <br/>
 https://github.com/mebis-lp/moodle-local_ai_manager
+
+### Plugins dependent on developer key
+
+Data Curso
+https://moodle.org/user/profile.php?id=7753475
 
