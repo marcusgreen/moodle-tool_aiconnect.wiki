@@ -43,6 +43,10 @@ The core of response processing involves parsing and validating JSON data:
 4. **Data Extraction**: Extract relevant fields from the decoded JSON object
 5. **Data Transformation**: Convert the response into a standardized format
 
+The data transformation step maps the provider-specific response format to a standardized structure that all AI actions can understand. This ensures consistency across different AI providers.
+
+📖 **[View the data transformation code on GitHub](https://github.com/moodle/moodle/blob/MOODLE_500_STABLE/ai/provider/openai/classes/process_generate_text.php#L70-L85)**
+
 #### Example Response Processing Code:
 
 The actual response processing can be seen in the OpenAI provider's text generation processor. Here's how a successful API response is handled:
