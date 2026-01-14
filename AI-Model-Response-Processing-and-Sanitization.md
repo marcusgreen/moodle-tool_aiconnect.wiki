@@ -18,7 +18,7 @@ When AI models return responses, they need to be processed to:
 
 ### 1. Raw Response Reception
 
-The raw response from the AI model is received in various formats depending on the action type:
+The raw response from the AI model is received as an HTTP response object. The system handles different action types:
 - Text generation
 - Image generation
 - Text summarization
@@ -26,44 +26,47 @@ The raw response from the AI model is received in various formats depending on t
 
 ### 2. Initial Validation
 
-Before any processing, the response undergoes basic validation:
-- Check if response is empty or null
-- Verify response structure matches expected format
-- Validate content type headers
+Before processing, the response undergoes basic validation:
+- Check HTTP status codes (200 for success, others for errors)
+- Verify the response body is not empty
+- Handle any request exceptions that may have occurred
 
-### 3. JSON Sanitization Process
+### 3. JSON Processing
 
-The core of response processing involves JSON sanitization to ensure clean, valid data:
+The core of response processing involves parsing and validating JSON data:
 
-#### Key Sanitization Steps:
+#### Key Processing Steps:
 
-1. **String Escaping**: All special characters are properly escaped to prevent JSON parsing issues
-2. **HTML Entity Encoding**: Convert HTML entities to their safe representations
-3. **Whitespace Normalization**: Standardize whitespace characters
-4. **Unicode Validation**: Ensure all characters are valid Unicode
-5. **Structure Validation**: Verify JSON structure matches expected schema
+1. **Response Body Extraction**: Get the raw response body content
+2. **JSON Decoding**: Parse the JSON response using `json_decode()`
+3. **Error Handling**: Check for JSON parsing errors using `json_last_error()`
+4. **Data Extraction**: Extract relevant fields from the decoded JSON object
+5. **Data Transformation**: Convert the response into a standardized format
 
-#### Example Sanitization Code:
+#### Example Response Processing Code:
+
+The actual response processing can be seen in the OpenAI provider's text generation processor. Here's how a successful API response is handled:
 
 ```php
-// Example from response_base.php
-public function sanitize_json_response($response) {
-    // Convert to string if not already
-    $response = (string)$response;
-    
-    // Basic HTML entity encoding
-    $response = htmlspecialchars($response, ENT_QUOTES, 'UTF-8');
-    
-    // JSON validation and repair
-    $decoded = json_decode($response);
-    if (json_last_error() !== JSON_ERROR_NONE) {
-        // Attempt to repair malformed JSON
-        $response = $this->repair_malformed_json($response);
-    }
-    
-    return $response;
+// From provider/openai/classes/process_generate_text.php
+protected function handle_api_success(ResponseInterface $response): array {
+    $responsebody = $response->getBody();
+    $bodyobj = json_decode($responsebody->getContents());
+
+    return [
+        'success' => true,
+        'id' => $bodyobj->id,
+        'fingerprint' => $bodyobj->system_fingerprint,
+        'generatedcontent' => $bodyobj->choices[0]->message->content,
+        'finishreason' => $bodyobj->choices[0]->finish_reason,
+        'prompttokens' => $bodyobj->usage->prompt_tokens,
+        'completiontokens' => $bodyobj->usage->completion_tokens,
+        'model' => $bodyobj->model ?? $this->get_model(),
+    ];
 }
 ```
+
+📖 **[View the actual code on GitHub](https://github.com/moodle/moodle/blob/MOODLE_500_STABLE/ai/provider/openai/classes/process_generate_text.php)**
 
 ### 4. Content-Specific Processing
 
@@ -81,13 +84,13 @@ Different response types undergo additional processing:
 - Verify image dimensions
 - Apply size constraints
 
-### 5. Security Filtering
+### 5. Security Considerations
 
-All responses pass through security filters:
-- XSS prevention filters
-- SQL injection prevention
-- Malicious script detection
-- Content policy enforcement
+While the current implementation focuses on JSON parsing and data extraction, security is handled at different levels:
+- **Input Validation**: Ensures only valid JSON is processed
+- **Error Handling**: Gracefully handles malformed responses
+- **Moodle Security Layer**: The broader Moodle framework provides additional security measures
+- **Provider Authentication**: Each provider handles its own authentication and authorization
 
 ### 6. Final Validation
 
@@ -99,11 +102,45 @@ Before returning to the caller:
 
 ## Error Handling
 
-When sanitization fails:
-1. Log the error with detailed context
-2. Return a safe fallback response
-3. Notify administrators of the issue
-4. Provide user-friendly error messages
+The system handles various types of errors in the abstract processor:
+
+```php
+// From provider/openai/classes/abstract_processor.php
+protected function handle_api_error(ResponseInterface $response): array {
+    $responsearr = [
+        'success' => false,
+        'errorcode' => $response->getStatusCode(),
+    ];
+
+    $status = $response->getStatusCode();
+    if ($status >= 500 && $status < 600) {
+        $responsearr['errormessage'] = $response->getReasonPhrase();
+    } else {
+        $bodyobj = json_decode($response->getBody()->getContents());
+        $responsearr['errormessage'] = $bodyobj->error->message;
+    }
+
+    return $responsearr;
+}
+```
+
+📖 **[View the error handling code on GitHub](https://github.com/moodle/moodle/blob/MOODLE_500_STABLE/ai/provider/openai/classes/abstract_processor.php)**
+
+### Error Types Handled:
+
+#### API Errors:
+- HTTP status codes other than 200 are treated as errors
+- Error responses are parsed to extract meaningful error messages
+- Different handling for server errors (5xx) vs client errors (4xx)
+
+#### JSON Parsing Errors:
+- If `json_decode()` fails, the error is caught and handled
+- Malformed JSON responses are logged for debugging
+- User-friendly error messages are returned to the caller
+
+#### Network Errors:
+- Request exceptions are caught and handled gracefully
+- Connection timeouts and network issues are managed appropriately
 
 ## Best Practices
 
