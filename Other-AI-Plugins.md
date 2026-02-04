@@ -63,6 +63,10 @@ https://github.com/developerck/moodle-atto_aic
 **Tiny MCE plugin to integrate with Mebis suite** <br/>
 https://github.com/mebis-lp/moodle-tiny_ai
 
+** Label assignments with information about the AI Assessment Scale. 
+https://moodle.org/plugins/local_assignmentnotice
+
+
 **Smart Edu Content summaries**<br/>
 https://github.com/dired-ufla/moodle-block_smartedu
 
