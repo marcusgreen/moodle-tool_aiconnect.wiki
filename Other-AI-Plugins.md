@@ -8,7 +8,7 @@ This is an attempt to create a list, the quality of the plugins may vary widely.
 
 ## images
 
-AI Image repository for AI image generation and editing tool accessible from the  editor and file managers
+**AI Image repository**<br/>
 https://moodle.org/plugins/repository_aiimage
 
 ## Chat
@@ -24,6 +24,11 @@ https://github.com/marcusgreen/moodle-qtype_aitext
 
 **Generate quiz questions from course content** <br/>
 https://github.com/mebis-lp/moodle-qbank_questiongen
+
+((AI Generated ALT Tags and much more
+https://github.com/bycs-lp/moodle-local_ai_injection
+
+https://moodle.org/plugins/local_ai_injection
 
 https://github.com/yedidiaklein/moodle-local_aiquestions
 
