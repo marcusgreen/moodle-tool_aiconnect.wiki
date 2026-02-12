@@ -13,7 +13,7 @@ https://moodle.org/plugins/repository_aiimage
 
 ## Chat
 **Mebis chat** <br/>
-https://github.com/mebis-lp/moodle-block_ai_chat
+https://github.com/-lp/moodle-block_ai_chat
 
 **Chat block** <br/>
 https://github.com/Limekiller/moodle-block_openai_chat
@@ -23,7 +23,7 @@ https://github.com/Limekiller/moodle-block_openai_chat
 https://github.com/marcusgreen/moodle-qtype_aitext
 
 **Generate quiz questions from course content** <br/>
-https://github.com/mebis-lp/moodle-qbank_questiongen
+https://github.com/bycs-lp/moodle-qbank_questiongen
 
 ((AI Generated ALT Tags and much more
 https://github.com/bycs-lp/moodle-local_ai_injection
@@ -66,7 +66,7 @@ https://github.com/khairu-aqsara/moodle-blocks_terusrag
 https://github.com/developerck/moodle-atto_aic
 
 **Tiny MCE plugin to integrate with Mebis suite** <br/>
-https://github.com/mebis-lp/moodle-tiny_ai
+https://github.com/bycs-lp/moodle-tiny_ai
 
 ** Label assignments with information about the AI Assessment Scale. 
 https://moodle.org/plugins/local_assignmentnotice
@@ -82,7 +82,7 @@ https://github.com/michael-milette/moodle-local_aiid
 https://github.com/yedidiaklein/moodle-repository_txttoimg
 
 **Control the mebis back end** <br/>
-https://github.com/mebis-lp/moodle-block_ai_control
+https://github.com/bycs-lp/moodle-block_ai_control
 
 **Uses Moodle core_ai (creators sell keys) **
 https://github.com/industria-elearning/moodle-aiprovider_datacurso
@@ -101,7 +101,7 @@ https://github.com/enovation/moodle-local_ai_connector
 https://github.com/marcusgreen/moodle-tool_aiconnect
 
 **Mebis AI Manager/connector** <br/>
-https://github.com/mebis-lp/moodle-local_ai_manager
+https://github.com/bycs-lp/moodle-local_ai_manager
 
 ### Plugins dependent on developer key
 
